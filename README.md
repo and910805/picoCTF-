@@ -1,9 +1,16 @@
-# picoCTF
-<font size='5px' color='#FF1493' face="DFKai-sb"><b>
+# picoCTF｜學習筆記
 
-</b>
-</font>
-## <font size='10px'>Web Exploitation</font>
+這份筆記整理我在 picoCTF 練習期間接觸的 Web、數位鑑識與基礎工具概念。下文含題目解答，想自行練習的讀者請先完成題目再回來對照。
+
+## 複習時的紀錄方式
+
+1. 用一句話描述題目想考的觀念。
+2. 將直接觀察到的資料和自己的推論分開寫。
+3. 把可以應用在日常開發或防禦工作的教訓留在最後。
+
+內容限於競賽提供的學習環境。請尊重活動規則與其他參賽者，不要把練習內容套用到未授權的系統。
+
+## Web Exploitation
 ### <font size='6px'>題目GET aHEAD</font>
 ![](https://i.imgur.com/gWuXnHM.png)
 * <font color='red'>提示</font>
@@ -214,7 +221,7 @@
      一樣打'OR 1=1 -- 就可以登入
      當然他的flag藏起來了，這裡F12打開就可以看到
      ![](https://i.imgur.com/q32GJuq.png)
-## <font size='10px'>Foriensics 鑑識</font>
+## Forensics 數位鑑識
  
  <font color='purple' size='6px'><span>基本工具</span> </font>
  * binwalk
@@ -334,7 +341,7 @@
     [ls *](https://n.sfs.tw/mymedia/index/10365)
     [base64](https://shengyu7697.github.io/linux-base64/)
 
-## <font size='10px'>General Skills</font>
+## General Skills
 [**grep指令**](https://blog.gtwang.org/linux/linux-grep-command-tutorial-examples/)
 ```bash
 $grep 關鍵字 檔案1 檔案2 ...
@@ -416,6 +423,3 @@ $find / -name "flag.txt" 2>/dev/null #過濾掉報錯訊息
      c的int是有[大小限制的](https://openhome.cc/Gossip/CGossip/Datatype.html)
      我們是看看輸入會超過的範圍，他將會產生亂數使我們金額剩餘超大
      便可以買我們的flag了
-
-
-
